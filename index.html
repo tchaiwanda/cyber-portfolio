@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tchai's Portfolio</title>
+    <link rel="stylesheet" href="style_merged.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script src="https://kit.fontawesome.com/035467559e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container navbar">
+            <a class="brand" href="#header">TC</a>
+            <nav>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <span class="nav-close" aria-label="Close menu"></span>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>IAM & Security Engineer,</p>
+                <h1>Hello, I'm <span>Tchai</span><br></h1>
+            </div>
+        </div>
+    </div>
+    <!-- -------about--------- --> 
+    <div id="about">
+        <div class="container">
+            <div class="row">
+              <div class="profile-img-wrapper">
+                <img src="images/user.png" alt="Profile photo" class="profile-pic">
+              </div>              
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+IAM-focused security engineer with experience spanning identity governance,
+privileged access management, Microsoft Entra ID, CyberArk PAM, and
+automation. Skilled in designing and securing identity driven environments
+through RBAC, Conditional Access, MFA, and Zero Trust principles.
+
+My background combines hands on IAM engineering, security operations,
+and cloud security across enterprise environments, with a strong focus
+on building secure, scalable identity solutions and automating access
+management workflows.
+</p>
+
+                    <div class="tab-titles">
+                      <p class="tab-links active-link" onclick="opentab('skills', event)">Skills</p>
+                      <p class="tab-links" onclick="opentab('experience', event)">Experience</p>
+                      <p class="tab-links" onclick="opentab('education', event)">Education</p>
+                    </div>                    
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                          <li><span>Identity & Access Management</span><br>
+                          Microsoft Entra ID, CyberArk PAM, Okta, Active Directory,
+                          Conditional Access, RBAC, MFA, Identity Governance
+                          </li>
+
+                        <li><span>Authentication & Federation</span><br>
+                          SAML 2.0, OAuth 2.0, OpenID Connect (OIDC), SCIM, SSO
+                        </li>
+
+                        <li><span>Automation</span><br>
+                          PowerShell, Microsoft Graph API, Python, Bash, REST APIs
+                        </li>
+
+                        <li><span>Cloud & Security</span><br>
+                          Azure, AWS, Zero Trust, Microsoft Sentinel, Wazuh XDR
+                        </li>
+
+                        <li><span>Networking & Analysis</span><br>
+                        Wireshark, tcpdump, DNS Analysis, Packet Analysis, DDoS Detection
+                        </li>
+                        </ul>
+                      </div>
+                      <div class="tab-contents" id="experience">
+                        <ul>
+                          <li><span>Oct 2025 - Present</span><br>Security Operations Engineer, AvantGuard</li>
+                          <li><span>Mar 2025 - Oct 2025</span><br>Security Systems Administrator, Cyrion Systems</li>
+                          <li><span>Aug 2024 - Feb 2025</span><br>Systems Engineer (Contract), Yale University</li>
+                          <li><span>Aug 2023 - Aug 2024</span><br>IAM Analyst (Contract), Richemont North America</li>
+                          <li><span>Aug 2023 - Oct 2023</span><br>Endpoint Security Technician, Waterbury Hospital</li>
+                          <li><span>Oct 2021 - Jun 2023</span><br>Information Security Analyst, The Children's Center of Hamden</li>
+                        </ul>
+                      </div>
+                      <div class="tab-contents" id="education">
+                        <ul>
+                          <li><span>In Progress</span><br>M.S. Cybersecurity & Information Assurance, Western Governors University</li>
+                          <li><span>2023</span><br>BSc Computer Information Systems, Post University</li>
+                          <li><span>2021</span><br>Full-Stack Web Developer Bootcamp, UConn</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+                    </div>
+    <!-- -------------certifications------------ -->
+    <section id="certifications">
+        <div class="container">
+          <h1 class="sub-title">Certifications</h1>
+          <div class="skills-list">
+            <div><i class="fa-brands fa-microsoft"></i><h2>Microsoft Certified: SC-300 (Identity & Access Administrator)</h2><p></p></div>
+            <div><i class="fa-brands fa-microsoft"></i><h2>Microsoft Certified: Azure Fundamentals</h2><p></p></div>
+            <div><i class="fa-brands fa-microsoft"></i></i><h2>Microsoft Certified: Security, Compliance, and Identity</h2><p></p></div>
+            <div><i class="fa-brands fa-aws"></i><h2>AWS Certified Solutions Architect Associate (In Progress)</h2><p></p></div>
+            <div><i class="fa-solid fa-wifi"></i><h2>CompTIA Network+</h2><p></p></div>
+            <div><i class="fa-solid fa-lock"></i><h2>CompTIA Security+</h2><p></p></div>
+          </div>
+        </div>
+      </section>
+    <!-- --------Portfolio------------------ -->
+
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">Projects</h1>
+        <div class="work-list">
+    
+          <!-- Project Card: Entra ID JML Lifecycle Automation -->
+          <div class="work" onclick="openModal('modal-entra')">
+            <img src="images/entra-id.png" alt="Entra ID JML Lifecycle Automation">
+            <div class="layer">
+              <h3>Entra ID JML Lifecycle Automation</h3>
+              <p>PowerShell + Microsoft Graph API. Automated provisioning, role changes, and offboarding workflows with audit logging.</p>
+            </div>
+          </div>
+
+          <!-- Project Card: Okta IAM Lab -->
+          <div class="work" onclick="openModal('modal-okta')">
+            <img src="images/okta.png" alt="Okta IAM Lab">
+            <div class="layer">
+              <h3>Okta IAM Lab</h3>
+              <p>Built an enterprise IAM lab implementing RBAC, MFA, SAML, OIDC, and Joiner-Mover-Leaver workflows.</p>
+            </div>
+          </div>
+    
+          <!-- Project Card: Zero Trust DevSecOps Homelab -->
+          <div class="work" onclick="openModal('modal-zerotrust')">
+            <img src="images/zero-trust.png" alt="Zero Trust DevSecOps Homelab">
+            <div class="layer">
+              <h3>Zero Trust DevSecOps Homelab</h3>
+              <p>Tailscale, Docker, Wazuh, WireGuard, RustDesk, Zero Trust architecture.</p>
+            </div>
+          </div>
+
+          <!-- Project Card: Splunk Brute Force Detection Lab -->
+          <div class="work" onclick="openModal('modal-net')">
+            <img src="images/splunk.png" alt="Brute Force Detection Lab">
+            <div class="layer">
+              <h3>Splunk Brute Force Detection Lab</h3>
+              <p>Built a lab to identify brute force login attempts using log analysis and detection rules, showcasing skills in monitoring, alerting, and defending against credential-based attacks.</p>
+            </div>
+          </div>
+
+          <!-- Project Card: Virtual SOC Lab -->
+          <div class="work" onclick="openModal('modal-soc')">
+            <img src="images/soc-lab.png" alt="Virtual SOC Lab">
+            <div class="layer">
+              <h3>Virtual SOC Lab Simulation</h3>
+              <p>Simulated real-world attacks and defensive strategies in a lab environment using Kali Linux & Wireshark.</p>
+            </div>
+          </div>
+    
+          <!-- Project Card: Python Port Scanner -->
+          <div class="work" onclick="openModal('modal-portscanner')">
+            <img src="images/port-scanner.png" alt="Port Scanner">
+            <div class="layer">
+              <h3>Python-Based Port Scanner</h3>
+              <p>Developed a port scanner using Python sockets and integrated Nmap for deeper reconnaissance.</p>
+            </div>
+          </div>
+    
+          <!-- Project Card: Snapshot Automation
+          <div class="work" onclick="openModal('modal-recipe')">
+            <img src="images/work-1.png" alt="Recipe App">
+            <div class="layer">
+              <h3>PowerCLI Snapshot Automation</h3>
+              <p>PowerShell script that generates VM snapshots and emails them daily to manage vSphere eniroments.</p>
+            </div>
+          </div>
+             -->
+          <!-- Project Card: Music App 
+          <div class="work" onclick="openModal('modal-music')">
+            <img src="images/work-2.png" alt="Music App">
+            <div class="layer">
+              <h3>Music App</h3>
+              <p>App for exploring music and building playlists using a full-stack MERN architecture.</p>
+            </div>
+          </div>
+             -->
+        <!-- Project Card: Wi-Fi Security Lab -->
+          <div class="work" onclick="openModal('modal-wifi')">
+          <img src="images/wifi-lab.png" alt="Wi-Fi Security Lab">
+          <div class="layer">
+          <h3>Wi-Fi Security Lab with ESP8266</h3>
+          <p>Built a wireless lab using ESP8266 Deauther firmware to simulate Wi-Fi attacks and test defenses.</p>
+        </div>
+        </div>
+        </div>
+    
+        <a href="https://github.com/tchaiwanda?tab=repositories" class="btn">See more</a>
+      </div>
+    
+      <!-- 🔍 Modal Templates -->
+
+      <div id="modal-entra" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal-entra')">&times;</span>
+
+    <h2>Entra ID JML Lifecycle Automation</h2>
+
+    <p>Built a PowerShell and Microsoft Graph API automation solution covering the full identity lifecycle: provisioning, role changes, and offboarding. Added audit logging for compliance and access certification workflows.
+    </p>
+
+    <a href="https://github.com/tchaiwanda/entra-id-automation"
+       target="_blank">
+       View on GitHub
+    </a>
+  </div>
+</div>
+
+<div id="modal-okta" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal-okta')">&times;</span>
+
+    <h2>Okta IAM Lab</h2>
+
+    <p> Built an enterprise IAM lab in Okta implementing RBAC, MFA enforcement, OIDC and SAML integration, group-based access control, and identity lifecycle workflows.
+    </p>
+
+    <a href="https://github.com/tchaiwanda/okta-iam-lab"
+       target="_blank">
+       View on GitHub
+    </a>
+  </div>
+</div>
+
+<div id="modal-zerotrust" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal-zerotrust')">&times;</span>
+
+    <h2>Zero Trust DevSecOps Homelab</h2>
+
+    <p>
+      Engineered a zero-trust lab using Tailscale, WireGuard, RustDesk, Docker, and Wazuh XDR. Implemented node-based identity controls, file integrity monitoring, and automated recovery workflows.
+    </p>
+    <a href="https://github.com/tchaiwanda"
+       target="_blank">
+       View on GitHub
+    </a>
+  </div>
+</div>
+
+      <div id="modal-wifi" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-wifi')">&times;</span>
+          <h2>Wi-Fi Security Lab with ESP8266 Deauther</h2>
+          <p>
+            This project documents a hands-on wireless security lab using an ESP8266 devboard running Spacehuhn's Deauther firmware. 
+            The goal was to explore Wi-Fi attacks and defenses in a safe, isolated environment for cybersecurity learning.
+          </p>
+          <a href="https://github.com/tchaiwanda/wifi-security-lab" target="_blank">View on GitHub</a>
+        </div>
+      </div> 
+      
+      <div id="modal-soc" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-soc')">&times;</span>
+          <h2>Virtual SOC Lab Simulation</h2>
+          <p>Built a virtual SOC lab using Kali Linux and Wireshark to simulate cyberattacks and responses. Practiced exploitation, threat hunting, and packet analysis in a secure environment.</p>
+          <a href="https://github.com/tchaiwanda/Virtual-SOC-Lab" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    
+      <div id="modal-net" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-net')">&times;</span>
+          <h2>Network Infrastructure & Threat Analysis Lab</h2>
+          <p>Simulated enterprise networking by configuring virtual routers, DNS, and firewalls. Identified vulnerabilities and practiced system monitoring techniques.</p>
+          <a href="https://github.com/tchaiwanda?tab=repositories" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    
+      <div id="modal-portscanner" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-portscanner')">&times;</span>
+          <h2>Python-Based Port Scanner</h2>
+          <p>Created a custom Python tool to scan open ports and enumerate services. Integrated Nmap for deeper insights, showcasing offensive security skills.</p>
+          <a href="https://github.com/tchaiwanda/Port_Scanner" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    
+      <div id="modal-recipe" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-recipe')">&times;</span>
+          <h2>vSphere Snapshot Automation</h2>
+          <p>Script to manage vSphere environments efficiently using PowerShell and PowerCLI.</p>
+          <a href="https://github.com/tchaiwanda?tab=repositories" target="_blank">View Live</a>
+        </div>
+      </div>
+    
+      <div id="modal-music" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal-music')">&times;</span>
+          <h2>Music App</h2>
+          <p>Explore, create, and manage music playlists. Features user login and dynamic playlist creation. Built with React, MongoDB, Node.js, and Express.</p>
+          <a href="https://github.com/dmcaulay97/Vibez" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+         
+<!--------------------------contact-------------->
+<section id="contact">
+  <div class="contact-container">
+    <h2>Contact Me</h2>
+    <p>Have a question, opportunity, or just want to say hello? Feel free to reach out below.</p>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <p class="form-message" id="form-message"></p>
+    </form>    
+
+    <a href="/ChambersTResume.pdf" class="btn">
+    Download Resume
+    </a>
+    <!-- Social Links -->
+     
+<div class="social-icons">
+  <a href="https://github.com/tchaiwanda" target="_blank"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/tchaiwanda/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="mailto:tchaiwanda.chambers@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="copyright">
+    <p>© 2025 Tchaiwanda Chambers. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+  <!---------------------------java---------->  
+
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+   
+    function opentab(tabname, event){
+    for(let tablink of tablinks){
+        tablink.classList.remove("active-link");
+    }
+    for(let tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+</script>
+
+<script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+
+</script>
+<script>
+  // Open modal by ID
+  function openModal(id) {
+    document.getElementById(id).style.display = 'block';
+  }
+
+  // Close modal by ID
+  function closeModal(id) {
+    document.getElementById(id).style.display = 'none';
+  }
+
+  // Optional: close modal when clicking outside the modal content
+  window.onclick = function(event) {
+    const modals = document.querySelectorAll(".modal");
+    modals.forEach(modal => {
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  }
+</script>
+<script>
+  const form = document.getElementById('contact-form');
+  const message = document.getElementById('form-message');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    message.textContent = 'Message sent successfully!';
+    message.style.color = '#00ff88';
+
+    // Optional: actually send using mailto
+    window.location.href = `mailto:tchaiwanda.chambers@gmail.com?subject=Message from ${form.name.value}&body=${form.message.value}`;
+
+    setTimeout(() => {
+      message.textContent = '';
+      form.reset();
+    }, 4000);
+  const menuBtn = document.querySelector('.menu-toggle, .fa-bars'); // your hamburger
+  const navList = document.querySelector('nav ul');
+  const closeBtn = document.querySelector('.nav-close');
+
+  function openMenu(){
+    navList.classList.add('show');
+    document.body.classList.add('menu-open');
+  }
+  function closeMenu(){
+    navList.classList.remove('show');
+    document.body.classList.remove('menu-open');
+  }
+
+  if(menuBtn) menuBtn.addEventListener('click', openMenu);
+  if(closeBtn) closeBtn.addEventListener('click', closeMenu);
+
+  // Optional: close when clicking a link
+  navList?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  });
+</script>
+</body>
+</html>
